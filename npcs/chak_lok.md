@@ -10,7 +10,7 @@
 
 _source: deep-research cascade 2026-09-28 (P1/P2 pointers; P3 strategy) · capture: web_fetch. Aggregated from the corpus claims carrying `entity: chak_lok` -- not composed from the raw research result._
 
-**Why this file exists (promoted at P3, model analysis -- 2026-09-28):** P1 and P2 gave Chak 'Lok one line each, so he stayed generic. P3 gave a full paragraph of strategy from two sources plus an achievement bound to his kill, which meets the named-individual rule's "paragraph of strategy detail" test. The P3 result itself recommended promoting only Tovarus/Hyperius; extending the rule to him is this session's call.
+**Why this file exists (promoted, model analysis -- 2026-09-28):** P1 and P2 gave Chak 'Lok one line each, so he stayed generic. P3 gave a full paragraph of strategy from two sources plus an achievement bound to his kill, which meets the named-individual rule's "paragraph of strategy detail" test. The P3 result itself recommended promoting only Tovarus/Hyperius; extending the rule to him is this session's call.
 
 ## Current status
 

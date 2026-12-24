@@ -10,7 +10,7 @@
 
 _source: deep-research cascade 2026-09-28 (P2 pointers; P3 strategy) · capture: web_fetch. Aggregated from the corpus claims carrying `entity: tovarus_hyperius` (see See also) -- not composed from the raw research result._
 
-**Why this file exists (promoted at P3, model analysis -- 2026-09-28):** P2 named this pair the strongest promotion candidate; P3 found six-plus dedicated boss guides, a unique arena-reset rule, an achievement, and the pair are the only occupants of a zone with no FOB and no fast travel. One combined file, not two, because they are fought as a unit and every tactic is about the pair. The P3 result recommended the same.
+**Why this file exists (promoted, model analysis -- 2026-09-28):** P2 named this pair the strongest promotion candidate; P3 found six-plus dedicated boss guides, a unique arena-reset rule, an achievement, and the pair are the only occupants of a zone with no FOB and no fast travel. One combined file, not two, because they are fought as a unit and every tactic is about the pair. The P3 result recommended the same.
 
 ## Current status
 

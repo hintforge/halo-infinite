@@ -27,7 +27,7 @@ Full location detail: `../items/skulls.md`. [spoiler: progression/late-game · c
 
 3 of the 45 total are mission-bound, in Outpost Tremonius (z03_outpost_tremonius). MapGenie (2026-10-06) instead shows four cores in and around the outpost with none marked mission-only [Contradicted across sources -- see `../items/upgrades.md`]. [spoiler: progression · confidence: medium (contradicted)]
 
-(P2) The Graveyards island (Pelican Down, `ow_graveyards`) holds 5 more. Whether the island can be walked or flown back to after the credits is [Contradicted across sources] (P3) -- the 5 are recoverable through Mission Replay of Pelican Down whatever the answer, so never permanently lost. See `../nav/ow_graveyards.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Contradicted across sources -- see notes]
+(P2) The Graveyards island (Pelican Down, `ow_graveyards`) holds 5 more. Whether the island can be walked or flown back to after the credits is [Contradicted across sources] -- the 5 are recoverable through Mission Replay of Pelican Down whatever the answer, so never permanently lost. See `../nav/ow_graveyards.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Contradicted across sources -- see notes]
 
 (P3) FOB captures are not in Mission Replay's replayable list (it names only outposts, targets and Marine events), and the Forza Veloce timer cannot be restarted on the same save -- those two are the only things Replay does not give back. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: high · Single source -- verify · class:official-pr]
 

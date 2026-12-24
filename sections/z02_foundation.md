@@ -13,11 +13,11 @@ Chief retrieves the Weapon AI from Zeta Halo's underbelly. [spoiler: progression
 
 > see npcs/the_weapon.md for full summary
 
-- (P2) The Infinity / Echo 216 hologram sequence plays -- a ship-AI hologram listing UNSC IFF tags. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki · entity: echo_216 · entity-status: friendly]
+- The Infinity / Echo 216 hologram sequence plays -- a ship-AI hologram listing UNSC IFF tags. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki · entity: echo_216 · entity-status: friendly]
 
 > see npcs/echo_216.md for full summary
 
-## Boss (P3)
+## Boss
 
 Tremonius is fought at the end of this mission, before the elevator ride. You place a power seed in the crucible to restore power to the elevator, then deploy the Weapon at the terminal; the elevator descends carrying Tremonius and two Major Jackals with orange (hardened) shields. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 5 sources, 1 language · entity: tremonius · entity-status: hostile]
 
@@ -31,7 +31,7 @@ Tremonius is fought at the end of this mission, before the elevator ride. You pl
 
 > see npcs/tremonius.md for full summary
 
-## Equipment (P2)
+## Equipment
 
 The Shield Core is taken from a dead Spartan in this mission -- see `../items/abilities.md` and `../nav/z02_foundation.md`. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language]
 
@@ -48,7 +48,7 @@ The Shield Core is taken from a dead Spartan in this mission -- see `../items/ab
 ## See also
 
 - `../npcs/tremonius.md` -- the boss at the end of this mission
-- `../nav/z02_foundation.md` -- gate list (P2)
+- `../nav/z02_foundation.md` -- gate list
 - `../npcs/the_weapon.md`
 - `../items/skulls.md` -- Cowbell Skull location
 

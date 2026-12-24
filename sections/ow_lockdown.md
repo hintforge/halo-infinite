@@ -18,7 +18,7 @@ First overworld region, opened after Outpost Tremonius. [spoiler: progression ·
 
 ## See also
 
-- `../nav/ow_lockdown.md` -- gate list (P2)
+- `../nav/ow_lockdown.md` -- gate list
 - `../nav/architecture.md` -- FOB/outpost/HVT registry
 - `../items/weapons.md` -- HVT variant table
 

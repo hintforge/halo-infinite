@@ -24,7 +24,7 @@ Not applicable -- narrative encounter, no gameplay/build interaction. [Not cover
 
 ## Quests
 
-Tries to warn Chief during the Conservatory mission. Not tied to any achievement in P1 research. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · confidence: medium (single source, community-wiki)]
+Tries to warn Chief during the Conservatory mission. Not tied to any achievement. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · confidence: medium (single source, community-wiki)]
 
 ## Achievements
 

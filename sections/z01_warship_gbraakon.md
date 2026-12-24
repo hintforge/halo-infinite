@@ -13,8 +13,8 @@ Opening mission. Chief is recovered adrift by Echo 216 and fights through a Bani
 
 > see npcs/echo_216.md for full summary
 
-- (P2) The pilot of the Pelican you free from the hangar's stasis beam is Echo 216. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 2 languages · entity: echo_216 · entity-status: friendly]
-- (P2) The ship is destroyed as you leave; Foundation's opening cutscene shows it exploding. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki]
+- The pilot of the Pelican you free from the hangar's stasis beam is Echo 216. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 2 languages · entity: echo_216 · entity-status: friendly]
+- The ship is destroyed as you leave; Foundation's opening cutscene shows it exploding. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki]
 
 > see npcs/echo_216.md for full summary
 
@@ -34,7 +34,7 @@ The Database-tab reclassification means Gbraakon's UNSC-log count looks like "1"
 
 ## See also
 
-- `../nav/z01_warship_gbraakon.md` -- gate list (P2)
+- `../nav/z01_warship_gbraakon.md` -- gate list
 - `../npcs/echo_216.md`
 - `../items/skulls.md` -- Boom Skull location
 - `../achievements.md`

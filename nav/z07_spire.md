@@ -53,7 +53,7 @@ To `ow_graveyards` via edge `(z07_spire, ow_graveyards)` -- a scripted exit from
 
 - "Spire" (z07, in Connections, with a light bridge inside) is **not** "The Command Spire" (z11, in Reformation, reached by gravity lift). [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high · Confirmed: 2 sources, 1 language]
   - The Command Spire has no light bridge -- you grapple across instead. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 2 sources, 1 language]
-- **Co-op replay soft-lock (P1):** skipping the cutscene after the final terminal in co-op Mission Replay can soft-lock players -- don't skip it. See `../sections/z07_spire.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium]
+- **Co-op replay soft-lock:** skipping the cutscene after the final terminal in co-op Mission Replay can soft-lock players -- don't skip it. See `../sections/z07_spire.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium]
 
 ## Sources
 

@@ -5,7 +5,7 @@
 
 Core game-system rules. `_source: deep-research cascade 2026-09-28 · capture: web_fetch_` applies to every claim below unless a line overrides it (P1 base; P2 additions marked "(P2)").
 
-## Saving and checkpoints (P2)
+## Saving and checkpoints
 
 No manual save; autosave only. A "Saving checkpoint" is only a death-reload point; "Saving progress" survives quitting. Checkpoints fire only when you're out of immediate danger with full shields; fast travel, collectibles, HVT kills and outpost clears force a save. Full table: `nav/architecture.md` "Save stations / checkpoints". [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: high · Confirmed: 3 sources, 1 language]
 
@@ -86,7 +86,7 @@ A Propaganda Tower is a small optional Banished broadcast tower; its glowing yel
 
 - Per-target locations, disputes, variant behavior (including the Calcine Disruptor) and the one still-open source question live in `items/weapons.md`; this section keeps only the unlock rule.
 
-## Campaign co-op and the Winter Update (P3)
+## Campaign co-op and the Winter Update
 
 Network co-op arrived with the Winter Update (Nov 8, 2022), alongside Mission Replay and 25 new achievements. It adds no zones or edges (`nav/architecture.md`); it changes how progress and collectibles are shared. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: high · Confirmed: 4 sources, 1 language]
 
@@ -117,7 +117,7 @@ Full per-Skull location/effect table: `items/skulls.md`. Difficulty tiers: Easy,
 Named bosses/commanders that do **not** carry a per-entity `npcs/` file (one-line mentions, no strategy paragraph -- see `npcs/index.md` "No entity overlay" note). Chak 'Lok, Bassus and Hyperius/Tovarus were promoted at P3 and now have files; the entries below are what remains generic:
 
 - **Chak 'Lok, Bassus, Hyperius and Tovarus** -- promoted to per-entity files at P3 (see `npcs/chak_lok.md`, `npcs/bassus.md`, `npcs/tovarus_hyperius.md`). [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0]
-- **Hunter pair at Spire's base** (z07_spire) -- guards the gravity lift ("Hunter. Killer."). The Spire's mission boss, Adjutant Resolution, was promoted to a per-entity file at P2 -- see `npcs/adjutant_resolution.md`. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · achievement: Hunter. Killer.]
+- **Hunter pair at Spire's base** (z07_spire) -- guards the gravity lift ("Hunter. Killer."). The Spire's mission boss, Adjutant Resolution, was promoted to a per-entity file -- see `npcs/adjutant_resolution.md`. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · achievement: Hunter. Killer.]
 - **Okro 'Vagaduun** -- also an HVT (see `items/weapons.md`); commonly the first HVT found, south of ow_lockdown's starting zone. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · achievement: Headhunter]
 - **Barroth** -- HVT, sits high on hexagonal pillars during The Sequence (ow_reformation). [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1]
 - **Hunter pairs** -- recur at Spire's base and at Nexus (Vintage Fisticuffs: defeat the Nexus pair using only melee finishing blows). [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · achievement: Vintage Fisticuffs] (Nexus pair is late-game per its post-point-of-divergence location; the Spire pair is progression)
@@ -136,7 +136,7 @@ _source: web research 2026-10-09 (Gamerguides outpost pages, Halopedia Banished 
 - What the guides do say: reinforcements are tied to outpost progress and arrive "dropped in from ships" (Forge of Teash: as you move from silo to silo, mostly elite Brutes; Riven Gate: each gate lowered triggers a wave; Horn of Abolition: a wave at one point, same enemy types as before). Inference, not stated by any source: waves are scripted to objective steps, so killing the ships probably does not cancel the next trigger. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: low · Single source per outpost (Gamerguides) -- verify · class:community-guide]
 - Phantoms (Halopedia): heavily modified gunship/dropship Type-44 and Type-52 variants; a Phantom is also something the Banished build at their own outposts. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: medium · Halopedia, single source]
 
-For named individuals WITH per-entity files (major recurring bosses and companions), see `npcs/index.md` and the linked `npcs/<id>.md` files: Tremonius, Jega 'Rdomnai, Escharum, the Harbinger, Despondent Pyre, Echo 216, the Weapon, Adjutant Resolution (P2), Chak 'Lok, Bassus and Tovarus/Hyperius (P3).
+For named individuals WITH per-entity files (major recurring bosses and companions), see `npcs/index.md` and the linked `npcs/<id>.md` files: Tremonius, Jega 'Rdomnai, Escharum, the Harbinger, Despondent Pyre, Echo 216, the Weapon, Adjutant Resolution, Chak 'Lok, Bassus and Tovarus/Hyperius.
 
 ## Cross-system dependencies
 

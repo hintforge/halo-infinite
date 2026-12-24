@@ -20,7 +20,7 @@ Into the Command Spire via edge `(ow_reformation, z10_nexus)` -- cross the exten
 **Type:** story-gate
 **Point of no return:** point-of-divergence. **Entering the Command Spire closes the open world until the credits -- finish side content first.** Nothing is permanently lost (postgame reopens everything), but outposts, HVTs, FOBs and overworld collectibles wait until after the ending. Warn the player before this edge, not after. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high · Confirmed: 3 sources, 1 language]
 - Halopedia: "Upon entering the Command Spire to start the mission Nexus, players pass through the campaign's point of no return." [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 2 sources, 1 language]
-- No overworld content is permanently lost, because postgame reopens it (P1). [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: high]
+- No overworld content is permanently lost, because postgame reopens it. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: high]
 
 ## Outgoing edges
 
@@ -51,7 +51,7 @@ Into the Command Spire via edge `(ow_reformation, z10_nexus)` -- cross the exten
 
 - **Retaliation 05 audio log** -- near FOB Lima during The Sequence (Shacknews). [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · category: easter-egg · confidence: medium]
 - **Archaeological Findings audio logs** -- The Sequence has four of them (Halopedia); P1 counts 4 Banished logs here. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · category: easter-egg · confidence: medium]
-- **Black Eye Skull (P3)** -- in the southern part of the region, a small cave behind a tall waterfall (pool at the top, wrecked vehicle in front, opening on the right about halfway up); grapple to the rock shelf and crouch through. Not tied to a mission, so it is collectable now or postgame. Full detail: `../items/skulls.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · category: easter-egg · confidence: high · Confirmed: 4 sources, 1 language]
+- **Black Eye Skull** -- in the southern part of the region, a small cave behind a tall waterfall (pool at the top, wrecked vehicle in front, opening on the right about halfway up); grapple to the rock shelf and crouch through. Not tied to a mission, so it is collectable now or postgame. Full detail: `../items/skulls.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · category: easter-egg · confidence: high · Confirmed: 4 sources, 1 language]
 - **Bridge bypass** -- Halopedia says you can skip extending the bridge by flying a Banshee or Wasp across, or by fast travel. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Single source -- verify · class:community-wiki]
 - **Every collectible site in this region** -- `../optional_zones/ow_reformation_collectibles.md` (MapGenie, 2026-10-06): each row carries its item code and grid cell (A-H by 1-9; the Black Eye Skull is K11 in F8), and most items with map-site screenshots have an approach note at the end of that file. FOB and outpost cells: `../optional_zones/index.md` "Landmarks by grid cell". [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · _source: MapGenie 2026-10-06 · capture: web_fetch_]
 

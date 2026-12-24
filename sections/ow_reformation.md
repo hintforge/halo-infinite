@@ -21,7 +21,7 @@ _source: deep-research cascade 2026-09-28 · capture: web_fetch_
 
 ## See also
 
-- `../nav/ow_reformation.md` -- gate list: four beacons, bridge, point-of-no-return warning (P2)
+- `../nav/ow_reformation.md` -- gate list: four beacons, bridge, point-of-no-return warning
 - `../nav/architecture.md` -- the ow_reformation -> z10_nexus point-of-divergence edge
 - `../items/weapons.md` -- Barroth's HVT entry
 

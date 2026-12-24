@@ -25,7 +25,7 @@ Not applicable -- narrative role, no build/combat interaction attributed to him 
 ## Quests
 
 - **House of Reckoning rescue arc (z14):** the mission's narrative through-line is rescuing Echo 216; his presence is confirmed by a Banished audio log placed "behind Echo 216" and by Escharum's Phase-1 shield attack also damaging him. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · entity: escharum · confidence: high · Confirmed: 3 sources]
-- **Shield damage transfer (P3):** while Escharum's shield is up (P3 sources call it phase 2; P1 called it phase 1 -- the same shield phase), shooting him is pointless because the Pilot is wired to a machine and takes the damage instead; the Spanish Crónica de Gipuzkoa guide says it "transferirá el daño a Echo 216". [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · entity: echo_216 · entity-status: friendly · confidence: high · Confirmed: 2 sources, 2 languages · translated from: Spanish]
+- **Shield damage transfer:** while Escharum's shield is up (P3 sources call it phase 2; P1 called it phase 1 -- the same shield phase), shooting him is pointless because the Pilot is wired to a machine and takes the damage instead; the Spanish Crónica de Gipuzkoa guide says it "transferirá el daño a Echo 216". [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · entity: echo_216 · entity-status: friendly · confidence: high · Confirmed: 2 sources, 2 languages · translated from: Spanish]
 
 ## Achievements
 

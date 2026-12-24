@@ -10,7 +10,7 @@
 
 _source: deep-research cascade 2026-09-28 (P2 name; P3 confirmation and strategy) · capture: web_fetch. Aggregated from the corpus claims carrying `entity: bassus` -- not composed from the raw research result._
 
-**Why this file exists (promoted at P3, model analysis -- 2026-09-28):** P2 had one line and one source for the name; P3 confirmed it in four sources and gave a paragraph of strategy, which meets the named-individual rule's "paragraph of strategy detail" test. The P3 result recommended only "upgrade the name to confirmed"; promoting him is this session's call.
+**Why this file exists (promoted, model analysis -- 2026-09-28):** P2 had one line and one source for the name; P3 confirmed it in four sources and gave a paragraph of strategy, which meets the named-individual rule's "paragraph of strategy detail" test. The P3 result recommended only "upgrade the name to confirmed"; promoting him is this session's call.
 
 ## Current status
 

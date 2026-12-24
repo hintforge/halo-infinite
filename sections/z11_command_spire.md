@@ -11,7 +11,7 @@ Not the same location as mission 7, "Spire." [spoiler: late-game · enemy-tier: 
 
 - **Hear These Words!** -- unlocks here. **Spire Stalker** -- 40 Stalker Rifle kills in this mission. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · achievement: Hear These Words!, Spire Stalker]
 
-## Boss (P3)
+## Boss
 
 Adjutant Resolution, fight 2 -- full detail: `../npcs/adjutant_resolution.md`. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language · entity: adjutant_resolution · entity-status: hostile]
 

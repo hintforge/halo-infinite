@@ -22,7 +22,7 @@ Full hint-ladder version lives in `../puzzles/`. Summary: after using the consol
 
 2 UNSC logs, both near the mission's end. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2]
 
-## Story beats (P2)
+## Story beats
 
 - The mission opens on a cutscene at Escharum's holotable, with the Harbinger in hologram and the captive Pilot. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki · entity: escharum · entity-status: hostile · entity: harbinger · entity-status: hostile · entity-hidden: yes · entity: echo_216 · entity-status: friendly]
 
@@ -32,7 +32,7 @@ Full hint-ladder version lives in `../puzzles/`. Summary: after using the consol
 
 ## See also
 
-- `../nav/z12_repository.md` -- gate list (P2)
+- `../nav/z12_repository.md` -- gate list
 - `../puzzles/` -- full Grunt Birthday Party hint ladder
 - `../items/skulls.md`
 - `../npcs/escharum.md`, `../npcs/echo_216.md` -- the mid-puzzle cutscene

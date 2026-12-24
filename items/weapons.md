@@ -47,7 +47,7 @@ Shock Rifle: see "Shock Rifle -- how it works" below. HVT variant extras from th
 
 ## Variant weapons (22 total: 15 from HVTs + 7 from Valor)
 
-Kill an HVT **and its entire escort** to permanently unlock its variant in FOB weapon racks (per-save unlock; in co-op each player keeps their own HVT variants and teammates don't share them until they earn them themselves -- confirmed at P3, and Mission Replay can replay HVT targets). [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 6 sources · achievement: Headhunter, Bloodstars' Bane]
+Kill an HVT **and its entire escort** to permanently unlock its variant in FOB weapon racks (per-save unlock; in co-op each player keeps their own HVT variants and teammates don't share them until they earn them themselves -- confirmed, and Mission Replay can replay HVT targets). [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 6 sources · achievement: Headhunter, Bloodstars' Bane]
 
 ### HVT variants (container-level unlock chain)
 

@@ -48,7 +48,7 @@ To `z15_silent_auditorium` via edge `(z14_house_of_reckoning, z15_silent_auditor
 
 ## Optional branches / shortcuts
 
-- **Collectibles (P1):** 1 UNSC log, 2 Banished logs -- see `../sections/z14_house_of_reckoning.md`.
+- **Collectibles:** 1 UNSC log, 2 Banished logs -- see `../sections/z14_house_of_reckoning.md`.
 
 ## Common confusions
 

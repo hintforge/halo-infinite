@@ -18,8 +18,8 @@ Despondent Pyre, Zeta Halo's caretaker AI, tries to warn Chief here and is destr
 > see npcs/despondent_pyre.md for full summary
 > see npcs/harbinger.md for full summary
 
-- (P2) The cutscene in the central room shows Despondent Pyre through a window into the main chamber. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language · entity: despondent_pyre · entity-status: friendly]
-- (P2) At the bottom of the central chamber: the monitor's broken chassis, a Cortana memory, then Skimmers attack and the objective becomes "Find us a way out". [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki · entity: despondent_pyre · entity-status: friendly]
+- The cutscene in the central room shows Despondent Pyre through a window into the main chamber. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language · entity: despondent_pyre · entity-status: friendly]
+- At the bottom of the central chamber: the monitor's broken chassis, a Cortana memory, then Skimmers attack and the objective becomes "Find us a way out". [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki · entity: despondent_pyre · entity-status: friendly]
 
 > see npcs/despondent_pyre.md for full summary
 
@@ -33,7 +33,7 @@ _source: web research 2026-10-11 of https://www.halopedia.org/Conservatory (page
 
 ## See also
 
-- `../nav/z06_conservatory.md` -- gate list (P2)
+- `../nav/z06_conservatory.md` -- gate list
 - `../items/abilities.md` -- Drop Wall, Thruster
 - `../npcs/despondent_pyre.md`
 - `../npcs/harbinger.md`

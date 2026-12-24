@@ -49,7 +49,7 @@ To `ow_postgame` via edge `(z15_silent_auditorium, ow_postgame)` -- the credits 
 
 - **Bandana Skull** -- no-Sentinel-kill condition; see entry tip 1 and `../items/skulls.md`. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · category: easter-egg]
 
-- **Gatecrasher (P3)** -- timed run: breach the Auditorium in under three minutes (Steam's wording). Reported method: clear the opening area and walk through the opened door within 3 minutes of spawning, ideally on Easy with the Bandana Skull and a rocket launcher carried in; replay the mission via Mission Replay. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · Confirmed: 2 sources, 1 language · achievement: Gatecrasher · achievement-hidden: no · trigger_type: mastery]
+- **Gatecrasher** -- timed run: breach the Auditorium in under three minutes (Steam's wording). Reported method: clear the opening area and walk through the opened door within 3 minutes of spawning, ideally on Easy with the Bandana Skull and a rocket launcher carried in; replay the mission via Mission Replay. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · Confirmed: 2 sources, 1 language · achievement: Gatecrasher · achievement-hidden: no · trigger_type: mastery]
 
 ## Common confusions
 

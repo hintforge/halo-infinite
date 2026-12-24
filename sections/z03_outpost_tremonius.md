@@ -21,17 +21,17 @@ Tremonius is not fought in this mission -- he is the last encounter of Foundatio
 
 3 Spartan Cores (first in the corridor right after the lift, one outside by an armory, one behind the outpost), 1 locker, 1 Banished log. Hidden Experience and Money in the Bank typically unlock here. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · missable: yes (mission-bound; Mission Replay recovers) · achievement: Hidden Experience, Money in the Bank]
 
-## Fast travel (P3)
+## Fast travel
 
 Outpost Tremonius is a fast-travel destination once liberated, but it is not a lettered FOB (the FOB count stays at 12); at least one FOB must be captured before fast travel works at all. It is also where the postgame respawns you. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high · Confirmed: 3 sources, 1 language]
 
-## Story beats (P2)
+## Story beats
 
 - The open Cylix on the route has its engraving in yellow instead of the usual blue. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki]
 
 ## See also
 
-- `../nav/z03_outpost_tremonius.md` -- gate list (P2)
+- `../nav/z03_outpost_tremonius.md` -- gate list
 - `../npcs/tremonius.md`
 - `../nav/architecture.md` -- Zone Graph edge to ow_lockdown
 

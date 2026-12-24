@@ -44,7 +44,7 @@ To `ow_connections` via edge `(ow_lockdown, ow_connections)` -- the chasm bridge
 
 ## Optional branches / shortcuts
 
-- **Ransom Keep and the region's HVTs** -- available through this whole window; per-site detail is in `architecture.md` Optional Content and `../items/weapons.md`, not re-derived at P2; every collectible site in this region is in `../optional_zones/ow_lockdown_collectibles.md` (MapGenie, 2026-10-06; each row carries its item code and grid cell, and most items with map-site screenshots have an approach note at the end of that file); FOB and outpost cells are in `../optional_zones/index.md` "Landmarks by grid cell". [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high]
+- **Ransom Keep and the region's HVTs** -- available through this whole window; per-site detail is in `architecture.md` Optional Content and `../items/weapons.md`, not re-derived; every collectible site in this region is in `../optional_zones/ow_lockdown_collectibles.md` (MapGenie, 2026-10-06; each row carries its item code and grid cell, and most items with map-site screenshots have an approach note at the end of that file); FOB and outpost cells are in `../optional_zones/index.md` "Landmarks by grid cell". [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high]
 
 ## Common confusions
 

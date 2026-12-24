@@ -630,9 +630,9 @@ Corpora may add their own values when none of the conventional values fit. New v
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
 - **spoiler:** progression
-- **notes:** Combined entry -- 4 distinct co-op timing achievements sharing one shape (simultaneous multi-player action within a time window). All four descriptions match the official Winter Update notes word for word, and each is corroborated by the Waypoint achievements blog, Insider Gaming, XboxAchievements and Sportskeeda [Confirmed: 5 sources, 1 language]. Deepened at P3:
+- **notes:** Combined entry -- 4 distinct co-op timing achievements sharing one shape (simultaneous multi-player action within a time window). All four descriptions match the official Winter Update notes word for word, and each is corroborated by the Waypoint achievements blog, Insider Gaming, XboxAchievements and Sportskeeda [Confirmed: 5 sources, 1 language]. Deepened:
   - **Inseparable** (20G) -- the Nexus pair (z10) or the Spire-base pair (z07) are the easiest, most controlled setups; split the pair and burst both down together within the 3 seconds. [Single source -- verify · class:editorial-en for the "easiest pair" advice]
-  - **You, Me, Same Page** (20G) -- at the Excavation Site dig (z05), as placed at P2. TrueAchievements groups it with the main-story achievements and notes it is the only one there that cannot be done solo; the Waypoint co-op preview calls the Banished dig site the largest single objective the tether lets a team split across. [Confirmed: 2 sources, 1 language]
+  - **You, Me, Same Page** (20G) -- at the Excavation Site dig (z05), as placed. TrueAchievements groups it with the main-story achievements and notes it is the only one there that cannot be done solo; the Waypoint co-op preview calls the Banished dig site the largest single objective the tether lets a team split across. [Confirmed: 2 sources, 1 language]
   - **Controlled Demolition** (20G) -- Ransom Keep or the Forge of Teash. The developer anecdote shows the design: one player hits the plunger switch that raises the silos while another in a Wasp destroys them.
   - **Wolves at the Doors** (20G) -- Riven Gate. Three players is the reliable setup. The two-player method: one player hits the middle switch and takes a Banshee to the near switch while the partner triggers the far switch about 5 seconds later; it "may not unlock for you this way". [Single source -- verify · class:community-wiki]
   - **Missability of the four:** none; outposts and the Nexus/Spire mission replay through Mission Replay, and the two outpost achievements need a co-op session, so plan them for a replay with three players.
@@ -837,7 +837,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 - **enemy-tier:** 0
 - **puzzle-tier:** 0
 - **spoiler:** none
-- **notes:** Mapping resolved at P3: Impervious [Confirmed: 4 sources, 1 language], Big Brother [Confirmed: 4 sources, 1 language], Reaching Out [Confirmed: 4 sources, 1 language], Getting Defensive [Confirmed: 2 sources, 1 language]; Thrusters On Full has three sources for the description, but its name-to-description pairing is by elimination (the Steam profile pages show the description with the name clipped), so treat that one row as medium confidence. Gamepressure independently re-states "9 cores to buy all 4 upgrades" per piece. In co-op each player needs their own 9 per piece, and a core picked up by a teammate credits you only if you had not already collected it.
+- **notes:** Mapping resolved: Impervious [Confirmed: 4 sources, 1 language], Big Brother [Confirmed: 4 sources, 1 language], Reaching Out [Confirmed: 4 sources, 1 language], Getting Defensive [Confirmed: 2 sources, 1 language]; Thrusters On Full has three sources for the description, but its name-to-description pairing is by elimination (the Steam profile pages show the description with the name clipped), so treat that one row as medium confidence. Gamepressure independently re-states "9 cores to buy all 4 upgrades" per piece. In co-op each player needs their own 9 per piece, and a core picked up by a teammate credits you only if you had not already collected it.
 
 ### What's Rightfully Ours / Wardens of Zeta / First Responders / Hunting Party
 - **id:** What's Rightfully Ours, Wardens of Zeta, First Responders, Hunting Party
@@ -910,7 +910,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 - **enemy-tier:** 0
 - **puzzle-tier:** 0
 - **spoiler:** none
-- **notes:** 10G each (P3). [Confirmed: 2 sources, 1 language]
+- **notes:** 10G each. [Confirmed: 2 sources, 1 language]
 
 ### Keep It Steady / Rolling Thunder
 - **id:** Keep It Steady, Rolling Thunder
@@ -925,7 +925,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 - **enemy-tier:** 0
 - **puzzle-tier:** 0
 - **spoiler:** none
-- **notes:** 10G each (P3). Progress is shared across everyone aboard the vehicle, and both can also be done solo. [Confirmed: 2 sources, 1 language]
+- **notes:** 10G each. Progress is shared across everyone aboard the vehicle, and both can also be done solo. [Confirmed: 2 sources, 1 language]
 
 ## Discovery
 
@@ -994,7 +994,7 @@ Doing Your Part, Make a Little More Noise, Getting Strong Now and Sparring Partn
 
 ## Unreachable
 
-**Greased Lightning** -- its description was not retrieved by P1 research and Steam's list page shows none; it appears in neither the Halo Waypoint co-op achievement list nor Gamepressure's 69-entry campaign list, so it is presumed multiplayer-only. Recorded in `limitations.md`. (Gatecrasher was moved out of this section at P3 -- see the Mastery entry.)
+**Greased Lightning** -- its description was not retrieved by P1 research and Steam's list page shows none; it appears in neither the Halo Waypoint co-op achievement list nor Gamepressure's 69-entry campaign list, so it is presumed multiplayer-only. Recorded in `limitations.md`. (Gatecrasher was moved out of this section -- see the Mastery entry.)
 
 ## Genre vocabulary (corpus-specific)
 
@@ -1002,7 +1002,7 @@ Doing Your Part, Make a Little More Noise, Getting Strong Now and Sparring Partn
 
 ## Completeness self-check
 
-144 total names (live Steam list, re-fetched 2026-09-28 at P2 and again at P3) = 94 resolved above + 49 deferred (multiplayer) + 1 unreachable (Greased Lightning). Per-section id counts, recomputed by script at P3 ingestion: Progression 19 entry-headings / 21 ids; Mastery 19 / 23; Collection 16 / 35; Threshold 5 / 11; Discovery 4 / 4 = 94 ids (94 unique, no id written twice). Set check: every live name matched exactly one of resolved / deferred / unreachable; no corpus name absent from the live list. P1's earlier breakdown (17/24/24/10/5, summing to 80 not 93) and its 'verified by inspection' claim were wrong -- three campaign names (Visionary, Grab Some Cover, Evasive Maneuvers) had no entry; added under Progression at P2.
+144 total names (live Steam list, re-fetched 2026-09-28 at P2 and again) = 94 resolved above + 49 deferred (multiplayer) + 1 unreachable (Greased Lightning). Per-section id counts, recomputed by script: Progression 19 entry-headings / 21 ids; Mastery 19 / 23; Collection 16 / 35; Threshold 5 / 11; Discovery 4 / 4 = 94 ids (94 unique, no id written twice). Set check: every live name matched exactly one of resolved / deferred / unreachable; no corpus name absent from the live list. P1's earlier breakdown (17/24/24/10/5, summing to 80 not 93) and its 'verified by inspection' claim were wrong -- three campaign names (Visionary, Grab Some Cover, Evasive Maneuvers) had no entry; added under Progression.
 
 ## Sources
 

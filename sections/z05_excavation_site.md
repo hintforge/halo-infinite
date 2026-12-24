@@ -16,19 +16,19 @@ Overworld mission area with a Banished mining laser and the entrance to Conserva
 
 Contested count: one source lists 1 UNSC / 1 Banished / 1 Spartan log; a French-language guide lists 2 UNSC and no Spartan log. [Contradicted across sources · translated from: French · spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium]
 
-## Boss (P2)
+## Boss
 
-Bassus (name confirmed at P3: Windows Central, PCGamesN, Samurai Gamers and Gamepressure all use it) is the boss tied to the mining-laser encounter -- full detail: `../npcs/bassus.md`. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 4 sources, 1 language · entity: bassus · entity-status: hostile]
+Bassus (name confirmed: Windows Central, PCGamesN, Samurai Gamers and Gamepressure all use it) is the boss tied to the mining-laser encounter -- full detail: `../npcs/bassus.md`. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 4 sources, 1 language · entity: bassus · entity-status: hostile]
 
 > see npcs/bassus.md for full summary
 
-- Tactics (P3): he is a Brute Chieftain with a Gravity Hammer who charges with no stealth. Jump as the hammer lands, grapple away to keep your distance, strip his shield with plasma weapons, then switch to kinetic. Shock weapons and Dynamo grenades stun him, and his straight-line charges make Plasma and Spike grenades easy sticks. Explosive tanks sit behind the door on the right at the start, and three more are behind the furthest right door on the upper level. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 4 sources, 1 language · entity: bassus · entity-status: hostile]
+- Tactics: he is a Brute Chieftain with a Gravity Hammer who charges with no stealth. Jump as the hammer lands, grapple away to keep your distance, strip his shield with plasma weapons, then switch to kinetic. Shock weapons and Dynamo grenades stun him, and his straight-line charges make Plasma and Spike grenades easy sticks. Explosive tanks sit behind the door on the right at the start, and three more are behind the furthest right door on the upper level. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 4 sources, 1 language · entity: bassus · entity-status: hostile]
 
 > see npcs/bassus.md for full summary
 
 ## See also
 
-- `../nav/z05_excavation_site.md` -- gate list (P2)
+- `../nav/z05_excavation_site.md` -- gate list
 - `../npcs/bassus.md` -- the mining-laser boss
 - `../nav/architecture.md` -- Zone Graph edge to z06_conservatory
 

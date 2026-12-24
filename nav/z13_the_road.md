@@ -28,7 +28,7 @@ To `z14_house_of_reckoning` via edge `(z13_the_road, z14_house_of_reckoning)` --
 ## Entry tips (3 max)
 
 1. The only objective is to follow the road to the House of Reckoning -- there are no side branches worth hunting. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
-2. **Bring Shiela Home Safely** (P1): get the Scorpion to the House intact -- the safe method is to clear the road first and drive it across afterward. See `../sections/z13_the_road.md`. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · achievement: Bring Shiela Home Safely · achievement-hidden: no · trigger_type: mastery]
+2. **Bring Shiela Home Safely**: get the Scorpion to the House intact -- the safe method is to clear the road first and drive it across afterward. See `../sections/z13_the_road.md`. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · achievement: Bring Shiela Home Safely · achievement-hidden: no · trigger_type: mastery]
 3. Blast coils sit along the road -- useful against the heavy vehicle presence. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
 
 ## Sequential gates
@@ -42,11 +42,11 @@ To `z14_house_of_reckoning` via edge `(z13_the_road, z14_house_of_reckoning)` --
 
 ## Optional branches / shortcuts
 
-- none documented at P2.
+- none documented.
 
 ## Common confusions
 
-- **Bring Shiela Home Safely** belongs to this mission, not House of Reckoning (P1). [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high]
+- **Bring Shiela Home Safely** belongs to this mission, not House of Reckoning. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high]
 
 ## Sources
 

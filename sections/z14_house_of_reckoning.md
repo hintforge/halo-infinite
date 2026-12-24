@@ -20,7 +20,7 @@ Not the same as the achievement "Reckoning" or the Banished outpost "Armory of R
 
 > see npcs/jega_rdomnai.md for full summary
 
-- Jega tactics (P3): a cloaking Elite with a custom Energy Sword (PCGamesN says two), combo strings, very fast movement and a large shield and health pool. He has no ranged weapon, so distance is safety, but on high difficulties a single slash leaves you one hit from death. Turn on your flashlight to spot the cloak shimmer. Jump or grapple out of his lunges and punish during the recovery, when he cloaks and retreats. Use plasma on the shield, then kinetic; melee between combos does real damage but is risky. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language · entity: jega_rdomnai · entity-status: hostile]
+- Jega tactics: a cloaking Elite with a custom Energy Sword (PCGamesN says two), combo strings, very fast movement and a large shield and health pool. He has no ranged weapon, so distance is safety, but on high difficulties a single slash leaves you one hit from death. Turn on your flashlight to spot the cloak shimmer. Jump or grapple out of his lunges and punish during the recovery, when he cloaks and retreats. Use plasma on the shield, then kinetic; melee between combos does real damage but is risky. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language · entity: jega_rdomnai · entity-status: hostile]
 
 > see npcs/jega_rdomnai.md for full summary
 
@@ -28,11 +28,11 @@ Not the same as the achievement "Reckoning" or the Banished outpost "Armory of R
 
 > see npcs/escharum.md for full summary
 
-- Escharum tactics (P3): phase 1, he uses a Scrap Cannon variant with knockback, so stay in cover and deal kinetic damage. Phase 2, he raises an impenetrable shield: do not shoot him while it is up. Wait for the Weapon to expose a relay core, draw Escharum away from it, and destroy it. Expect a checkpoint after each relay. The outer tunnels hold explosive tanks, weapons and ammo refills. Final phase, he charges in straight lines with his hammer (Gamepressure names it the "Diminisher of Hope" and calls it an axe): grapple away, jump his slams, and shoot in bursts from range. For More Than He Bargained For, never let your shields fully break; the Steam 100% guide's cheese is Easy plus the Bandana Skull plus the Tank Gun with the Cowbell Skull. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 3 sources, 2 languages · entity: escharum · entity-status: hostile · achievement: More Than He Bargained For · achievement-hidden: no · trigger_type: mastery] The number of relays is [Contradicted across sources]: PCGamesN and a Spanish guide (Crónica de Gipuzkoa) say four, Windows Central implies three shield cycles, and the P1 pass recorded three destroys across four pillars. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: medium · Contradicted across sources -- see notes · translated from: Spanish · entity: escharum · entity-status: hostile]
+- Escharum tactics: phase 1, he uses a Scrap Cannon variant with knockback, so stay in cover and deal kinetic damage. Phase 2, he raises an impenetrable shield: do not shoot him while it is up. Wait for the Weapon to expose a relay core, draw Escharum away from it, and destroy it. Expect a checkpoint after each relay. The outer tunnels hold explosive tanks, weapons and ammo refills. Final phase, he charges in straight lines with his hammer (Gamepressure names it the "Diminisher of Hope" and calls it an axe): grapple away, jump his slams, and shoot in bursts from range. For More Than He Bargained For, never let your shields fully break; the Steam 100% guide's cheese is Easy plus the Bandana Skull plus the Tank Gun with the Cowbell Skull. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 3 sources, 2 languages · entity: escharum · entity-status: hostile · achievement: More Than He Bargained For · achievement-hidden: no · trigger_type: mastery] The number of relays is [Contradicted across sources]: PCGamesN and a Spanish guide (Crónica de Gipuzkoa) say four, Windows Central implies three shield cycles, and the P1 pass recorded three destroys across four pillars. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: medium · Contradicted across sources -- see notes · translated from: Spanish · entity: escharum · entity-status: hostile]
 
 > see npcs/escharum.md for full summary
 
-- Why the shield is untouchable in phase 2 (P3): the Pilot is wired to a machine and takes the damage instead; the Spanish guide says the shield "transferirá el daño a Echo 216" ("will transfer the damage to Echo 216"). [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 2 languages · translated from: Spanish · entity: echo_216 · entity-status: friendly]
+- Why the shield is untouchable in phase 2: the Pilot is wired to a machine and takes the damage instead; the Spanish guide says the shield "transferirá el daño a Echo 216" ("will transfer the damage to Echo 216"). [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 2 languages · translated from: Spanish · entity: echo_216 · entity-status: friendly]
 
 > see npcs/echo_216.md for full summary
 
@@ -53,7 +53,7 @@ Not the same as the achievement "Reckoning" or the Banished outpost "Armory of R
 
 ## See also
 
-- `../nav/z14_house_of_reckoning.md` -- gate list, stuck-trigger fix (P2)
+- `../nav/z14_house_of_reckoning.md` -- gate list, stuck-trigger fix
 - `../npcs/jega_rdomnai.md`, `../npcs/escharum.md`, `../npcs/echo_216.md`
 - `../achievements.md`
 

@@ -23,7 +23,7 @@ To `ow_reformation` via edge `(ow_graveyards, ow_reformation)` -- after the isla
 ## Outgoing edges
 
 - `(ow_graveyards, ow_reformation)` -- story-gate, board the Pelican after the boss encounter
-- `(TacMap, ow_graveyards)` -- conditional (Mission Replay), only after Pelican Down is completed; the guaranteed route back to the island's 5 Spartan Cores (P3)
+- `(TacMap, ow_graveyards)` -- conditional (Mission Replay), only after Pelican Down is completed; the guaranteed route back to the island's 5 Spartan Cores
 - **No fast-travel edge** -- you cannot fast travel off the island during Pelican Down, and the island has no FOBs.
 
 ## Entry tips (3 max)
@@ -52,15 +52,15 @@ To `ow_reformation` via edge `(ow_graveyards, ow_reformation)` -- after the isla
 
 ## Optional branches / shortcuts
 
-- **Island collectibles (P1):** 5 Spartan Cores, 1 locker, 3 Banished logs, 5 Spartan logs, 4 Propaganda Towers -- see `../sections/ow_graveyards.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high]
+- **Island collectibles:** 5 Spartan Cores, 1 locker, 3 Banished logs, 5 Spartan logs, 4 Propaganda Towers -- see `../sections/ow_graveyards.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high]
 
 ## Common confusions
 
 - **"Go to one of your captured FOBs before the bosses"** (GamePressure) -- wrong for this island: it has no FOBs and no fast travel out. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Contradicted across sources -- see notes · conflicts: GamePressure Pelican Down walkthrough]
 - **"FAST TRAVEL ONLINE" banner on the TacMap (seen in play 2026-10-11):** the TacMap corner can show "FAST TRAVEL ONLINE" on this island while no FOB marker is visible; the sources above say there is no fast travel off the island. Samurai Gamers' Pelican Down overview lists the mission's FOBs as "–" (none) and says nothing about fast travel; no source found says fast travel works here. Not resolved: the banner may mean something narrower than leaving the island. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: low · Single source -- verify · class:live-observation]
 - **Boss-fight checkpoint:** during the marsh boss fight, retreating to the ship graveyard near the water forces a checkpoint; going too far away forces a reset (Samurai Gamers). [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:editorial-en]
-- **"Can I come back here later?"** -- [Contradicted across sources] (P3). Neoseeker, Gamerpillar and Halopedia treat the region as mission-only; Gamepressure, Digital Trends and a Microsoft statement relayed by Kotaku point to free roaming after the campaign, and the Winter Update removed an erroneous kill volume near the eastern AA gun. A Steam user reports flying a Banshee off the island toward Reformation after the mission; no first-hand postgame walk-in was found and two Steam users report kill barriers. Safe answer: Mission Replay of Pelican Down always works (TacMap -> Pelican Down -> Replay Mission); free-roam re-entry is likely but unverified. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Contradicted across sources -- see notes]
-- **"Pelican Down" the achievement** unlocks at the *start* of this arc (P1) -- it is not the end-of-arc trigger. See `../sections/ow_graveyards.md`.
+- **"Can I come back here later?"** -- [Contradicted across sources]. Neoseeker, Gamerpillar and Halopedia treat the region as mission-only; Gamepressure, Digital Trends and a Microsoft statement relayed by Kotaku point to free roaming after the campaign, and the Winter Update removed an erroneous kill volume near the eastern AA gun. A Steam user reports flying a Banshee off the island toward Reformation after the mission; no first-hand postgame walk-in was found and two Steam users report kill barriers. Safe answer: Mission Replay of Pelican Down always works (TacMap -> Pelican Down -> Replay Mission); free-roam re-entry is likely but unverified. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Contradicted across sources -- see notes]
+- **"Pelican Down" the achievement** unlocks at the *start* of this arc -- it is not the end-of-arc trigger. See `../sections/ow_graveyards.md`.
 
 ## Sources
 

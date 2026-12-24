@@ -10,7 +10,7 @@
 
 _source: deep-research cascade 2026-09-28 (P2) · capture: web_fetch. Aggregated from the corpus claims carrying `entity: adjutant_resolution` (see See also) -- not composed from the raw research result._
 
-**Why this file exists (promoted at P2, model analysis -- 2026-09-28):** P1 kept Adjutant Resolution on the generic `enemy` vector because it had only a one-line mention. P2 still gives almost no strategy detail, but it shows he recurs across three missions (Spire, The Command Spire, Silent Auditorium) with a changing relationship -- the "recurring named antagonist" case in the named-individual rule, which a player will ask about by name. P3 then supplied strategy for both fights (two sources), so the Combat section below now carries weakness, hazards and recommended weapons.
+**Why this file exists (promoted, model analysis -- 2026-09-28):** P1 kept Adjutant Resolution on the generic `enemy` vector because it had only a one-line mention. P2 still gives almost no strategy detail, but it shows he recurs across three missions (Spire, The Command Spire, Silent Auditorium) with a changing relationship -- the "recurring named antagonist" case in the named-individual rule, which a player will ask about by name. P3 then supplied strategy for both fights (two sources), so the Combat section below now carries weakness, hazards and recommended weapons.
 
 ## Current status
 
@@ -26,7 +26,7 @@ A large Sentinel-type mech with a laser beam and rockets from its lower arms; fo
 
 ## Quests
 
-- What he is (P3): a Forerunner monitor, fighting from inside the mech. (`../sections/z07_spire.md`) [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language]
+- What he is: a Forerunner monitor, fighting from inside the mech. (`../sections/z07_spire.md`) [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language]
 - Spire (z07): before the fight, the escort who leads you to the elevator is Adjutant Resolution. (`../sections/z07_spire.md`) [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high]
 - Silent Auditorium (z15): he makes amends in a scripted scene. (`../nav/z15_silent_auditorium.md` gate 5) [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium · Single source -- verify · class:community-wiki]
 
@@ -38,8 +38,8 @@ None bound to him in the corpus.
 
 - **Fight 1 -- Spire (z07):** after you use the Weapon's release terminal. The arena transforms and pillars rise; use them as cover. (`../nav/z07_spire.md` gate 5) [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 3 sources, 1 language]
 - **Fight 2 -- The Command Spire (z11):** after you grapple across the chasm to the central elevator platform; pillars rise again. (`../nav/z11_command_spire.md` gate 6) [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language]
-- **Fight 1 tactics (P3):** fought mostly at range. Four glowing corner weak points -- breaking one briefly stuns him, and that stun is your grenade window. Plasma and Spike grenades work well; Frag and Dynamo grenades are "ineffective". The laser beam and the rockets from the mech's lower arms can nearly one-shot you on Heroic and Legendary, so hug walls and cover while they fire. Up close you can land a burst, but back off before his stomp. (`../sections/z07_spire.md`) [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language]
-- **Fight 2 tactics (P3):** the same kit on a golden mech. The walls are irregular, so the beam is harder to break line of sight from. Sentinel drones join the fight and drop Sentinel Beams, the recommended weapon against him. Spire Stalker (40 Stalker Rifle kills) is in the same mission -- bank those kills on the adds first. (`../sections/z11_command_spire.md`) [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language · achievement: Spire Stalker]
+- **Fight 1 tactics:** fought mostly at range. Four glowing corner weak points -- breaking one briefly stuns him, and that stun is your grenade window. Plasma and Spike grenades work well; Frag and Dynamo grenades are "ineffective". The laser beam and the rockets from the mech's lower arms can nearly one-shot you on Heroic and Legendary, so hug walls and cover while they fire. Up close you can land a burst, but back off before his stomp. (`../sections/z07_spire.md`) [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language]
+- **Fight 2 tactics:** the same kit on a golden mech. The walls are irregular, so the beam is harder to break line of sight from. Sentinel drones join the fight and drop Sentinel Beams, the recommended weapon against him. Spire Stalker (40 Stalker Rifle kills) is in the same mission -- bank those kills on the adds first. (`../sections/z11_command_spire.md`) [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language · achievement: Spire Stalker]
 
 ## Fight detail (doctor pass 2026-10-11)
 

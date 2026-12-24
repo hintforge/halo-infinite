@@ -14,19 +14,19 @@ Not the same location as mission 11, "The Command Spire." [spoiler: progression 
 
 > see npcs/adjutant_resolution.md for full summary
 
-- Fight 1 tactics (P3): fought mostly at range against a large Sentinel-type mech. Four glowing corner weak points; breaking one briefly stuns him, and that stun is your grenade window. Plasma and Spike grenades work well; Frag and Dynamo grenades are "ineffective". The deadly attacks are the laser beam and the rockets from the mech's lower arms, which can nearly one-shot you on Heroic and Legendary -- hug walls and cover while they fire. Up close you can land a burst, but back off before his stomp. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language · entity: adjutant_resolution · entity-status: hostile]
+- Fight 1 tactics: fought mostly at range against a large Sentinel-type mech. Four glowing corner weak points; breaking one briefly stuns him, and that stun is your grenade window. Plasma and Spike grenades work well; Frag and Dynamo grenades are "ineffective". The deadly attacks are the laser beam and the rockets from the mech's lower arms, which can nearly one-shot you on Heroic and Legendary -- hug walls and cover while they fire. Up close you can land a burst, but back off before his stomp. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language · entity: adjutant_resolution · entity-status: hostile]
 
 > see npcs/adjutant_resolution.md for full summary
 
 - **Known issue (co-op replay, P3):** skipping the cutscene after the boss and terminal can soft-lock players on a loading screen; the Winter Update notes list it as known. Workaround: do not skip that cutscene in co-op replays of Spire. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high · Single source -- verify · class:official-pr]
 
-## Story beats (P2)
+## Story beats
 
 - The escort you follow to the elevator before the fight is Adjutant Resolution himself. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language · entity: adjutant_resolution · entity-status: hostile]
 
 > see npcs/adjutant_resolution.md for full summary
 
-- What he is (P3): a Forerunner monitor, fighting from inside a large Sentinel mech. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language · entity: adjutant_resolution · entity-status: hostile]
+- What he is: a Forerunner monitor, fighting from inside a large Sentinel mech. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language · entity: adjutant_resolution · entity-status: hostile]
 
 > see npcs/adjutant_resolution.md for full summary
 
@@ -42,7 +42,7 @@ No collectible inside the Spire mission interior (correction 2026-10-11: the ear
 
 ## See also
 
-- `../nav/z07_spire.md` -- gate list (P2)
+- `../nav/z07_spire.md` -- gate list
 - `../npcs/adjutant_resolution.md`
 - `../mechanics.md` -- generic Hunter pairs
 - `../nav/architecture.md` -- Zone Graph edge to ow_graveyards

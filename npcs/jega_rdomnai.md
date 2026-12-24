@@ -20,8 +20,8 @@ Not applicable (hostile-only). Encountered in z14_house_of_reckoning -- see `../
 
 ## Capabilities
 
-A cloaking Elite with a custom Energy Sword (PCGamesN says two), combo strings, very fast movement and a large shield and health pool. He has no ranged weapon, so distance is safety -- but on high difficulties a single slash leaves you one hit from death. (P3) [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language]
-- He is the third of the Banished's Spartan Killers (P3). [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language]
+A cloaking Elite with a custom Energy Sword (PCGamesN says two), combo strings, very fast movement and a large shield and health pool. He has no ranged weapon, so distance is safety -- but on high difficulties a single slash leaves you one hit from death. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 2 sources, 1 language]
+- He is the third of the Banished's Spartan Killers. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 1 language]
 
 ## Quests
 
