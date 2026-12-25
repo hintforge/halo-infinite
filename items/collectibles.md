@@ -1,7 +1,7 @@
 # Items -- Collectibles (logs, lockers, artifacts)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-10-13
+**last_reconciled:** 2026-12-24
 
 _source: deep-research cascade 2026-09-28 · capture: web_fetch_
 
@@ -24,15 +24,18 @@ Three sub-types: UNSC, Banished, Spartan -- **104 in total: 37 UNSC / 28 Banishe
 | Pelican Down arc (ow_graveyards) | -- | 3 | 5 (Spartan; the same five some guides file as UNSC -- see above) | [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high · Confirmed: 4 sources, 1 language] |
 | The Sequence (ow_reformation) | -- | 4 (Archaeological Findings at the beacons) | -- | [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Confirmed: 2 sources, 1 language] |
 | Nexus (z10) | 2 | -- | -- | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high] |
-| Repository (z12) | 2 (both near the mission's end) | -- | -- | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high] |
+| The Command Spire (z11) | none | none | none | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 2 sources, 1 language (Samurai Gamers, Selphie1999Gaming, 2026-12-24)] -- one Skull (Mythic) is the only collectible |
+| Repository (z12) | 2 (one added by itself in a cutscene, one down the left path near the end) | -- | -- | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high] |
+| The Road (z13) | none | none | none | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 2 sources, 1 language (Samurai Gamers, Selphie1999Gaming, 2026-12-24)] -- no collectible of any kind |
 | House of Reckoning (z14) | 1 (northwest corner, first Basic Training room) | 2 (one before the Jega 'Rdomnai fight, one behind Echo 216) | -- | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · entity: jega_rdomnai, echo_216] -- the "behind Echo 216" log placement implies Echo's captivity, gated `story` on `entity: echo_216`, see `../npcs/echo_216.md` |
+| Silent Auditorium (z15) | none | none | none | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 2 sources, 1 language (Samurai Gamers, Gameranx, 2026-12-24)] -- one Skull (Bandana) is the only collectible |
 
 > see npcs/jega_rdomnai.md for full summary
 > see npcs/echo_216.md for full summary
 
 **Spire (z07) resolved 2026-10-11:** two collectibles, a UNSC audio log and a Spartan Core, both in the open world at the base of the Spire, outside the interior; none found inside the interior. Detail and sources: `../sections/z07_spire.md` "Collectibles"; map rows: `../optional_zones/ow_connections_collectibles.md` "Near Spire". [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Confirmed: 3 sources, 1 language · _source: web research 2026-10-11 (GGRecon, Gamer Guides) + MapGenie 2026-10-06_]
 
-**Still missing after P3:** per-mission log counts for The Command Spire, The Road and Silent Auditorium; no source was found. Nothing was found for the Conservatory either (P1 recorded no collectibles there). The Pelican Down locker holds the Warmaster's Prize BR coating (a multiplayer cosmetic; see Mjolnir Armor Lockers below). [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Single source -- verify · class:editorial-en for the locker contents (GamerGuides)]
+**Conservatory:** a dedicated mission page (Selphie1999Gaming, read 2026-12-24) also says there are no collectibles there. The Pelican Down locker holds the Warmaster's Prize BR coating (a multiplayer cosmetic; see Mjolnir Armor Lockers below). [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · Single source -- verify · class:editorial-en for the locker contents (GamerGuides)]
 
 **Where each one is (per region):** every overworld log, locker, artifact and Spartan Core site, grouped by nearest FOB or outpost, is in `../optional_zones/<zone>_collectibles.md` (ow_lockdown, ow_connections, ow_graveyards, ow_reformation). Mission-interior logs stay in the table above and the `../sections/` mission files. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: medium · _source: MapGenie 2026-10-06 · capture: web_fetch_]
 

@@ -35,7 +35,7 @@ See `controls.md` "Controller" for the recommended deadzone/vibration/crouch/cla
 
 ## HUD, subtitles, colorblind options
 
-Not covered by P1 research, nor by P2 (the navigation pass), nor by P3 (not reached). [The cascade is finished; fill from live observation.]
+[Not covered yet.]
 
 ## Network co-op and mission replay options
 

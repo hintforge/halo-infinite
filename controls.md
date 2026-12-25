@@ -29,4 +29,4 @@ Covered above per-input-method. No additional confirmed remap guidance beyond th
 
 ## Accessibility rebinds
 
-No accessibility-specific rebind discussion was recovered for the campaign. [Not covered -- the cascade is finished; fill from live observation.]
+No accessibility-specific rebind discussion was recovered for the campaign. [Not covered yet.]

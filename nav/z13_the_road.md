@@ -1,14 +1,14 @@
 # Nav -- The Road (z13_the_road)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-09-28
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (deep-research cascade), ingested 2026-09-28
 
 **Type:** main-story zone (linear exterior)
 **Linear?:** yes
 **Chapter:** 13. The Road (campaign section "Reckoning")
 
-_source: deep-research cascade 2026-09-28 · capture: web_fetch · category: mainline unless noted · confidence per claim · **coverage note:** every gate below is single-source (GamerGuides); treat as medium confidence -- see `../limitations.md`_
+_source: deep-research cascade 2026-09-28 · capture: web_fetch · category: mainline unless noted · confidence per claim · **coverage note:** the gate list was checked against five more walkthroughs on 2026-12-24; each line carries its own source count_
 
 ## Entry
 
@@ -33,12 +33,20 @@ To `z14_house_of_reckoning` via edge `(z13_the_road, z14_house_of_reckoning)` --
 
 ## Sequential gates
 
-1. **Follow the road** -- head along the long Banished-held road toward the House of Reckoning. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
-2. **Heavy Banished presence** -- elites and vehicles, including Wraith tanks along the road. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
-3. **Hunter pair** -- two Hunters on the route. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:editorial-en]
-4. **Blast coils** -- use the coils placed along the road. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
-5. **End gate + terminal** -- a gate at the end holds the Banished back; use the terminal to enter the fortress. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en · achievement: Reckoning · achievement-hidden: no · trigger_type: progression]
+1. **First outpost, with the Scorpion** -- a small Banished outpost just outside, holding captive Marines. An unused Scorpion tank stands here; Samurai Gamers puts the Marines left of the outpost and the tank up a ramp nearby. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 3 sources, 1 language]
+   - Other vehicles are there too: a Warthog (Gameswelt, Halopedia), a Wraith and a Chopper (Halopedia). [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:community-wiki]
+2. **Down the road** -- follow it toward the House of Reckoning; coils to shoot stand along the way. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 2 sources, 1 language]
+   - Snipers cover the first fight. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
+3. **Wraith on the road** -- it blocks the way; a fresh, empty one stands in a garage behind it. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-non-en · translated from: German]
+4. **Hunter pair** -- near the next stronghold, before the gate. Two guides name the pair; only Gameswelt gives the place. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:editorial-non-en · translated from: German]
+5. **Closed gate** -- grapple over it and use the control in the gatehouse to lower it if you want to bring the vehicle. On foot, just go over. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 4 sources, 2 languages]
+   - Elites guard the control (one in Halopedia, two in Gameswelt). [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · Confirmed: 2 sources, 2 languages]
+6. **Second stretch** -- more Banished arrive by drop pod and dropship, and an enemy tank waits near the end; Gamepressure suggests taking a Banshee against it, or going around it. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
+7. **Second gate** -- Selphie1999Gaming and Halopedia say it lowers by itself; Gamepressure says lower it like the first or grapple over. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Contradicted across sources -- see notes]
+8. **Bridge control, then the door** -- the control sits on a raised platform beside the fortress; extend the bridge, cross and go in. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high · Confirmed: 5 sources, 2 languages · achievement: Reckoning · achievement-hidden: no · trigger_type: progression]
    - `point_of_no_return:` chapter-bound
+
+_source: page research 2026-12-24 (Gamepressure, Samurai Gamers, Selphie1999Gaming, Gameswelt, Halopedia and Gamer Guides mission pages; links under Sources) · capture: web_fetch · confidence: per line · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
 
 ## Optional branches / shortcuts
 
@@ -51,5 +59,10 @@ To `z14_house_of_reckoning` via edge `(z13_the_road, z14_house_of_reckoning)` --
 ## Sources
 
 - https://www.gamerguides.com/halo-infinite/guide/walkthrough/campaign-missions/the-road (EN)
+- https://www.gamepressure.com/halo-infinite/the-road/zdf3a3 (EN, read 2026-12-24)
+- https://samurai-gamers.com/halo-infinite/mission-13-the-road-walkthrough/ (EN, read 2026-12-24)
+- https://selphie1999gaming.com/game-guides/halo-infinite-mission-the-road-walkthrough-guide/ (EN, read 2026-12-24)
+- https://www.gameswelt.de/halo-infinite/komplettloesung/komplettloesung-guide-fuer-kampagne-alle-spartan-kerne-mjolnir-waffenkammern-spezial-waffen-311682/20 (DE, read 2026-12-24)
+- https://www.halopedia.org/The_Road_(level) (EN, read 2026-12-24)
 - Samurai Gamers mission list (EN)
 - https://vandal.elespanol.com/guias/guia-halo-infinite-trucos-consejos-y-secretos/historia (ES mission list, 2025-12-26)

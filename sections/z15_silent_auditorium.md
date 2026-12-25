@@ -1,7 +1,7 @@
 # Silent Auditorium (z15)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-09-28
+**last_reconciled:** 2026-12-24
 
 _source: deep-research cascade 2026-09-28 · capture: web_fetch_
 
@@ -23,7 +23,7 @@ Bandana Skull -- kill or damage no Sentinels to reach the final lift; guides adv
 
 ## Achievements available here
 
-- **Gatecrasher** -- breach the Auditorium in under three minutes (Steam's own wording; a Winter Update achievement). Reportedly done by clearing the opening area and walking through the opened door within 3 minutes of spawning, ideally on Easy with the Bandana Skull and a rocket launcher carried in. Replay the mission via Mission Replay. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · achievement: Gatecrasher · achievement-hidden: no · trigger_type: mastery]
+- **Gatecrasher** -- breach the Auditorium in under three minutes (Steam's own wording; a Winter Update achievement). The timer runs from the moment you spawn until you walk through the first big door. Clear the opening area, use the switch and go through, ideally on Easy with the Bandana Skull and a rocket launcher carried in. Replay the mission via Mission Replay. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium · achievement: Gatecrasher · achievement-hidden: no · trigger_type: mastery]
 
 ## Community note
 

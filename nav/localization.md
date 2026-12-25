@@ -1,7 +1,7 @@
 # Localization toolkit -- Halo Infinite (campaign)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-09-28
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (deep-research cascade), ingested 2026-09-28
 
 The persona reads this file when CHECKPOINT.md's `player_position.confidence < high`. It tells the persona how to ask the player where they are, and how to map their answer to a `current_zone` in `architecture.md`.
@@ -27,11 +27,11 @@ _source: deep-research cascade 2026-09-28 · capture: web_fetch · category: mai
 | Downed Pelican; ship-graveyard marsh; three Gorespike AA guns; no FOB icons | ow_graveyards | The only region with no FOBs | [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high] |
 | Huge tower on a southeast island with its bridge pulled back; four objective-marked beacon towers; FOBs Hotel/Juliet/Kilo/Lima/November | ow_reformation | Beacons look like Forerunner pylons elsewhere -- only here are they objective-marked | [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1 · confidence: high] |
 | Descent below a gravity lift; gondola ride; central chamber with three crucibles | z10_nexus | Below the ring, not inside the Spire | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium] |
-| Beam-shaft lift; window onto hexagonal columns being manufactured; floor portal; grapple chasm; Observation Platform with Phantoms | z11_command_spire | No light bridge (vs. z07) | [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium] |
+| Beam-shaft lift; window onto hexagonal columns being manufactured; chamber of glowing orange portals with metal shapes floating through; floor portal; grapple chasm; Observation Platform with Phantoms | z11_command_spire | No light bridge (vs. z07) | [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium] |
 | Cavernous archive rooms; a distant structure on the horizon (the Silent Auditorium) | z12_repository | | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium] |
 | Long fortified road with Wraiths; gate + terminal at the end | z13_the_road | | [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2 · confidence: medium] |
 | Training halls with balconies; a room with a ship and a holo disc by sandbags | z14_house_of_reckoning | Not the Armory of Reckoning outpost | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high] |
-| Statue halls; chamber of glowing orange portals and floating metal shapes | z15_silent_auditorium | | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium] |
+| Fight in the open before a big door, two mounted cannons farther back; later a wide room with a large golden door; a long hall with a light bridge and a lift at one end | z15_silent_auditorium | | [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: high] |
 
 Story-tier landmark notes (lore; show only at story tier or on opt-in): z02 has an Infinity hologram sequence; z14's final room is a prisoner's cell; z15 opens in a specific ally's Pelican troop bay. See the matching `../sections/<zone>.md`. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: medium]
 

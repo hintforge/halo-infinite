@@ -1,7 +1,7 @@
 # Items -- Weapons
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-09-28
+**last_reconciled:** 2026-12-24
 
 _source: deep-research cascade 2026-09-28 · capture: web_fetch_
 
@@ -65,11 +65,12 @@ Kill an HVT **and its entire escort** to permanently unlock its variant in FOB w
 | Ik'Novus the Devourer | West of FOB Echo toward the mountains; carries a minigun, has a sniper escort | Volatile Skewer | Explosive spike | [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high] |
 | Arthoc | West of FOB November at the lake end | Ravager Rebound | Ricocheting shots | [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high] |
 | Writh Kul ("Wraith Kul") | South of FOB Hotel on a hexagonal cliff; bring a Wasp or Banshee | Pinpoint Needler | Lock-on, multi-target | [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high] |
-| Skimmer Patrol / Skimmer Alpha | Cave north of FOB Juliet -- **location disputed** (one source's description of "between FOB Kilo and Juliet" likely mis-describes Myriad instead) | Purging Shock Rifle | More range and damage | [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: medium (contradicted)] |
+| Skimmer Patrol / Skimmer Alpha | Small cave well north of FOB Juliet: take the road northeast of the FOB, go north, then turn west on the road. A tough Brute patrols outside; kill him before the Skimmers | Purging Shock Rifle | More range and damage | [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high (cave, north of Juliet; Confirmed: 3 sources, 1 language) / medium (road directions, Gameranx only; the Brute, Gamer Guides only)] |
 | Myriad | South of FOB Juliet or north of FOB Kilo | Backdraft Cindershot | Fragmenting, exploding shots | [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high] |
 | Ordo 'Mal | North of FOB Hotel | Scatterbound Heatwave | Tracking ricochets | [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1 · confidence: high] |
 
-None of the 15 HVTs warrant a per-entity `npcs/` file even after P3 (one-table-row depth; P3 added location and behavior detail for Briglard and Bipbap, not strategy) -- see `../npcs/index.md`. **Still open after P3:** the Purging Shock Rifle source (Skimmer cave north of FOB Juliet vs. the "between FOB Kilo and Juliet" wording that may describe Myriad) -- P3's search budget ran out before it.
+None of the 15 HVTs warrant a per-entity `npcs/` file even after P3 (one-table-row depth; P3 added location and behavior detail for Briglard and Bipbap, not strategy) -- see `../npcs/index.md`. The Skimmer target goes by two names: the kill message says "Skimmer Alpha" (Halopedia's transcript), most guides say "Skimmer Patrol"; which one the map marker prints was not found.
+_source: page research 2026-12-24 (gamerguides.com skimmer-patrol, gamertweak.com, gamepur.com, gameranx.com 282092, halopedia.org/Skimmer_Alpha_(mission)) · capture: web_fetch · confidence: medium · Single source -- verify · class:community-wiki (kill message) · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
 ### Valor-unlocked variants
 

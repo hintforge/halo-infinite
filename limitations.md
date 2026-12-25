@@ -52,9 +52,9 @@ Sources I found that look useful but couldn't fully fetch -- paywalls, Cloudflar
 - Block type: video-only; no segments transcribed within the P2 research budget.
 - Best alternative: text walkthroughs (Halopedia, GamerGuides, GamePressure, Neoseeker) -- 3+ sources for most zones.
 
-### Repository (z12), The Road (z13), Silent Auditorium (z15) step-level routing
+### Warship Gbraakon (z01), Repository (z12), The Road (z13), Silent Auditorium (z15) step-level routing
 - Topic: room-by-room gate order.
-- Block type: none (not blocked) -- simply thin coverage: every gate in these three zones is single-source (Halopedia or GamerGuides or Gameranx). Treat their gate lists in `nav/` as `confidence: medium` until corroborated. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1]
+- Resolved 2026-12-24: five to seven walkthroughs read for each, one of them German (Polish for z01); the gate lists in `nav/` were rewritten and carry a source count per line. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1]
 
 ### Tremonius boss-fight placement (resolved at P3, 2026-09-28)
 - Settled: the fight is the last encounter of Foundation (z02), five sources (GamerGuides, PCGamesN, Samurai Gamers, ScreenRant, Windows Central); Ascension fires on his death, Zeta at the z03 surface door a few minutes later. P1's z03 placement and one low-quality site's z03 / Gravity Hammer version were dropped. Corpus files updated: `npcs/tremonius.md`, `nav/z02_foundation.md`, `nav/z03_outpost_tremonius.md`, `nav/architecture.md`, `achievements.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1]
@@ -75,22 +75,20 @@ Sources I found that look useful but couldn't fully fetch -- paywalls, Cloudflar
 ## Entries (P3, 2026-09-28)
 
 ### Still unresolved or not reached by P3
-- **Purging Shock Rifle source** (Skimmer cave north of FOB Juliet vs. the "between FOB Kilo and Juliet" wording that may describe Myriad): the P3 search budget ran out first. See `items/weapons.md`. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1]
-- **Fog and Blind Skull locations** (west vs. southwest of FOB Alpha; west of FOB Hotel vs. DBLTAP's "Island 1"): not reached. See `items/skulls.md`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1]
-- **Second sources for Repository (z12), The Road (z13) and Silent Auditorium (z15) gates:** not reached, and no video was transcribed; their gate lists stay `confidence: medium`. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1]
-- **Per-mission collectible counts** for The Command Spire, The Road and Silent Auditorium: no source found. See `items/collectibles.md`. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2]
-- **Shield/health regeneration and melee numbers; whether the TacMap prints region names:** not reached. `mechanics.md` and `nav/localization.md` keep the gap. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0]
-- **Legendary / all-Skulls run strategy and speedrun movement tech:** only the HaloRuns record times were gathered (52:33 Easy, 55:14 Legendary, cited in `achievements.md` Forza Veloce); no route or tech breakdown. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0]
-- **Which release delivered the 100%-completion stances and charm:** not found; the official notes were amended to "an upcoming release". See `mechanics.md` co-op section. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0]
+- **Resolved 2026-12-24:** the Purging Shock Rifle's target (`items/weapons.md`), the Fog and Blind Skull places (`items/skulls.md`), second sources for the gates of z12, z13 and z15 (`nav/`), the per-mission counts (`items/collectibles.md`), and the release that brought the 100% stances (`mechanics.md`). [spoiler: progression · enemy-tier: 1 · puzzle-tier: 1]
+- **Shield, health and melee numbers:** looked for again 2026-12-24, no campaign figure found (`mechanics.md`). A forum post gives a stopwatch time without naming the mode and was not used. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0]
+- **Whether the TacMap prints region names:** looked for again 2026-12-24, not found; Halopedia's page on the map has only a stub for this game (`nav/localization.md`). [spoiler: none · enemy-tier: 0 · puzzle-tier: 0]
+- **All-Skulls strategy:** now in `items/builds.md`. **Speedrun:** besides the HaloRuns record times in `achievements.md`, Game Rant (December 2021) describes one big skip, from the start of Excavation Site to House of Reckoning: with the Grappleshot at level four, a ground pound timed with fast travel makes the game count you as dead, which switches off the timed kill barriers. DualShockers reported a run of 29:09 on Legendary, which does not fit the HaloRuns times above; run rules differ and were not checked. Whether the skip still works was not found, and no page listing movement techniques was read. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2 · confidence: medium · Single source -- verify · class:editorial-en]
+- **Outpost Tremonius cores:** three guides count 3 in the mission, the map data shows a fourth nearby; whether leaving early can lose one was not found. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1]
 
 ### Cross-source conflicts P3 left open (recorded in the corpus)
 - **Forza Veloce's "14" missions:** no source names the 14; the number is an official string only (`achievements.md`). The most likely reading (15 menu entries with Recovery and The Tower merged, plus one more merge such as Spire folding into Pelican Down) is [Hypothesis -- unverified]. The operational answer -- every main mission on one save within 8 hours, fresh save in a fresh slot -- does not depend on it. [spoiler: progression · enemy-tier: 0 · puzzle-tier: 1]
-- **Escharum relay count:** four (PCGamesN, Cronica de Gipuzkoa) vs. three (Windows Central; the P1 pass). See `npcs/escharum.md`. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0]
-- **Tovarus / Hyperius kill order:** five guides say Hyperius first, PCGamesN alone says Tovarus first. See `npcs/tovarus_hyperius.md`. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0]
+- **Escharum relay count:** settled at four (`npcs/escharum.md`; Gameswelt's German walkthrough also counts four, 2026-12-24). [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0]
+- **Tovarus / Hyperius kill order:** the game allows both orders (2026-12-24); the guides still disagree on which is better. See `npcs/tovarus_hyperius.md`. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0]
 - **Co-op Skull selection:** union (June 2022 preview) vs. intersection (GameSpot, Sept 2022); the retail notes do not settle it. See `mechanics.md`. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0]
 
 ### Blocked source at ingestion
-- **TrueAchievements** (a376267 Gatecrasher and comment threads): HTTP 403 to automated fetching on 2026-09-28. The Gatecrasher unlock method rests on the P3 result's reading of those guides; Steam's own list text was read directly. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2]
+- **TrueAchievements** (a376267 Gatecrasher and comment threads): HTTP 403 to WebFetch on 2026-09-28; the Gatecrasher page was read directly on 2026-12-24 through a local browser fetch and agrees with the method on file. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 2]
 
 ### Coverage of P3 itself
 - Sources were almost all English: one independent Spanish guide (Escharum), a Spanish translation of Windows Central (not independent), a Dutch news item and a French forum question. No PT-BR or DE source was reached. Reddit was not fetched. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0]

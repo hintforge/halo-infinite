@@ -1,7 +1,7 @@
 # Repository (z12)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-09-28
+**last_reconciled:** 2026-12-24
 
 _source: deep-research cascade 2026-09-28 · capture: web_fetch_
 
@@ -20,7 +20,7 @@ Full hint-ladder version lives in `../puzzles/`. Summary: after using the consol
 
 ## Collectibles
 
-2 UNSC logs, both near the mission's end. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2]
+2 UNSC logs: one is added by itself in a cutscene, one lies on a table down the left path near the end. [spoiler: late-game · enemy-tier: 0 · puzzle-tier: 2]
 
 ## Story beats
 

@@ -6,7 +6,7 @@
 **entity-hidden:** no
 **first-encounter-zone:** z14_house_of_reckoning
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-10-13
+**last_reconciled:** 2026-12-24
 
 _source: deep-research cascade 2026-09-28 · capture: web_fetch_
 
@@ -44,7 +44,7 @@ Two-phase fight:
 
 **P3 additions** (detail in `../sections/z14_house_of_reckoning.md`):
 - **Phase 2 shield:** he raises an impenetrable shield -- do not shoot him while it is up. Wait for the Weapon to expose a relay core, draw him away from it, and destroy it; expect a checkpoint after each relay. The outer tunnels hold explosive tanks, weapons and ammo refills. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 3 sources, 2 languages]
-- **Relay count: four** (PCGamesN; Crónica de Gipuzkoa, ES; and the three pages opened in the 2026-10-11 doctor pass, below). The earlier "three" (Windows Central implying three shield cycles; P1's three destroys across four pillars) is not supported by any opened page; resolved 2026-10-13. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: medium · Confirmed: 5 sources, 2 languages · translated from: Spanish]
+- **Relay count: four** (PCGamesN; Crónica de Gipuzkoa, ES; and the three pages opened in the 2026-10-11 doctor pass, below). The earlier "three" (Windows Central implying three shield cycles; P1's three destroys across four pillars) is not supported by any opened page; resolved 2026-10-13. Gameswelt's German walkthrough also counts four (read 2026-12-24). [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: high · Confirmed: 6 sources, 3 languages · translated from: Spanish, German]
 - **Final phase:** he charges in straight lines with his hammer (Gamepressure names it the "Diminisher of Hope" and calls it an axe): grapple away, jump his slams, shoot in bursts from range. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:editorial-en (weapon name)]
 - **Achievement cheese:** the Steam 100% guide's route for More Than He Bargained For is Easy plus the Bandana Skull plus the Tank Gun with the Cowbell Skull. [spoiler: late-game · enemy-tier: 2 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:community-wiki · achievement: More Than He Bargained For]
 - **Why the phase-2 shield is untouchable:** the Pilot is wired to a machine and takes the damage instead. See `../npcs/echo_216.md`. [spoiler: story · enemy-tier: 3 · puzzle-tier: 3 · category: lore · confidence: high · Confirmed: 2 sources, 2 languages]

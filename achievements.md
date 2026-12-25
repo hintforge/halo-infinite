@@ -479,7 +479,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 - **enemy-tier:** 2
 - **puzzle-tier:** 2
 - **spoiler:** late-game
-- **notes:** Reclassified at P3 from "unreachable" (P1 could not retrieve its description). Steam's own list gives the description and a 0.9% global unlock rate, which is a primary source; it is one of the Winter Update's achievements (not in the 24 announced, reportedly added before release). Three TrueAchievements guides and comments report it unlocking; their method is to clear the opening area and walk through the opened door within 3 minutes of spawning, ideally on Easy with the Bandana Skull and a rocket launcher carried in. [Confirmed: 2 sources (Steam list + TrueAchievements guides), 1 language · the TrueAchievements pages themselves were unreachable (HTTP 403) at ingestion, so their method text is via the P3 research result; confidence: medium]
+- **notes:** Reclassified at P3 from "unreachable" (P1 could not retrieve its description). Steam's own list gives the description and a 0.9% global unlock rate, which is a primary source; it is one of the Winter Update's achievements (not in the 24 announced, reportedly added before release). Method (three TrueAchievements guides, read directly 2026-12-24): the timer starts when you spawn and stops when you walk through the first big door, so clear the opening area, use the door's switch and go through within 3 minutes. Any difficulty, solo or co-op; Easy with the Bandana Skull and a rocket launcher or the Scorpion Gun is simplest, and one player did it in under two minutes with a gravity hammer. [Single source for the method -- verify · class:community-guide; confidence: medium]
 
 ### Stick Around
 - **id:** Stick Around

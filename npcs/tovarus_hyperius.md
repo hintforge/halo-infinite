@@ -6,7 +6,7 @@
 **entity-hidden:** no
 **first-encounter-zone:** ow_graveyards
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-10-11
+**last_reconciled:** 2026-12-24
 
 _source: deep-research cascade 2026-09-28 (P2 pointers; P3 strategy) · capture: web_fetch. Aggregated from the corpus claims carrying `entity: tovarus_hyperius` (see See also) -- not composed from the raw research result._
 
@@ -36,7 +36,8 @@ Full entry: `../achievements.md`.
 
 ## Combat
 
-- **Kill order is [Contradicted across sources].** Five guides (Windows Central, ScreenRant, GamerTweak, The Nerd Stash, Samurai Gamers) say kill Hyperius first: lure him to the west side, skewer or rocket the Chopper, and drain his shield with a Pulse Carbine or Sentinel Beam. PCGamesN alone says rocket Tovarus first from the destroyed ship, then use his dropped Scrap Cannon on Hyperius. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: medium · Contradicted across sources -- see notes]
+- **Kill order is your choice.** The game has a different line for the survivor depending on who dies first, so it allows both (Halopedia's quotes, read 2026-12-24). No source says that the order changes how the survivor fights. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:community-wiki · entity: tovarus_hyperius]
+- **Which first: guides disagree.** Five guides (Windows Central, ScreenRant, GamerTweak, The Nerd Stash, Samurai Gamers) say kill Hyperius first: lure him to the west side, skewer or rocket the Chopper, and drain his shield with a Pulse Carbine or Sentinel Beam. PCGamesN alone says rocket Tovarus first from the destroyed ship, then use his dropped Scrap Cannon on Hyperius. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: medium · Contradicted across sources -- see notes]
 - **Rules that matter:** the bosses' shields regenerate unless you keep damage on them. Leaving the arena resets the damage on the brothers but not the damage on the Chopper (GamerTweak). Reinforcements arrive after the first kill. Retreating to the ship graveyard near the water forces a checkpoint; straying too far forces a reset (Samurai Gamers). There is no FOB resupply on the island. [spoiler: progression · enemy-tier: 1 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:editorial-en (arena reset, checkpoint leash)]
 
 ## Fight detail (doctor pass 2026-10-11)
