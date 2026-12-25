@@ -56,4 +56,4 @@ Stitch's per-edge convergence audit (see [`stitch_and_zipper.md`](https://github
 
 <!-- Status vocabulary: open (just surfaced) | resolved (user picked authoritative value + corrected the other file) | accepted (user accepted both -- rare; usually means the claim is genuinely ambiguous in-game). When status flips to resolved, the next stitch run can re-evaluate the edge. -->
 
-_Stitch 2026-09-29: 0 inconsistencies between the cited sources. The corpus already records several open disagreements between outside sources (for example the postgame island access, the Forza Veloce mission list, the relay count and the boss kill order); those are documented as contradicted-across-sources claims in their own files and in `limitations.md`, and no edge here depends on one of them._
+_Stitch 2026-09-29: 0 inconsistencies between the cited sources. The corpus already records several open disagreements between outside sources (for example the postgame island access, the Forza Veloce mission list and the boss kill order); those are documented as contradicted-across-sources claims in their own files and in `limitations.md`, and no edge here depends on one of them._
