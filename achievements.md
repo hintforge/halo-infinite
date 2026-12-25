@@ -146,7 +146,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Ascension
 - **id:** Ascension
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Defeat Tremonius at the elevator at the end of Foundation (z02); it fires on his death, before you ride the elevator up.
 - **missable:** no
@@ -159,7 +159,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Zeta
 - **id:** Zeta
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Step out of the surface door in Outpost Tremonius (z03) once its terminal opens it -- it fires when the overview cutscene ends, a few minutes after Ascension, not at mission end.
 - **missable:** no
@@ -172,7 +172,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Fallen
 - **id:** Fallen
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Finish The Tower.
 - **missable:** no
@@ -185,7 +185,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Unearthed
 - **id:** Unearthed
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Shut down the Banished mining laser at Excavation Site.
 - **missable:** no
@@ -212,7 +212,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Hunter. Killer.
 - **id:** Hunter. Killer.
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Defeat the Hunter pair at the base of Spire.
 - **missable:** no
@@ -225,7 +225,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Pelican Down
 - **id:** Pelican Down
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Unlocks at the start of the AA-gun arc (shutting down the first Spire), not at the arc's end.
 - **missable:** no
@@ -239,7 +239,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### One Down…
 - **id:** One Down…
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Destroy one of the three Banished AA guns.
 - **missable:** no
@@ -266,7 +266,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Light the Way
 - **id:** Light the Way
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Reach the Beacons and assemble the Sequence.
 - **missable:** no
@@ -293,7 +293,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Hear These Words!
 - **id:** Hear These Words!
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Reach The Command Spire.
 - **missable:** no
@@ -320,7 +320,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Reckoning
 - **id:** Reckoning
-- **hidden:** no
+- **hidden:** yes
 - **trigger_type:** progression
 - **trigger:** Enter House of Reckoning.
 - **missable:** no
@@ -958,7 +958,7 @@ Corpora may add their own values when none of the conventional values fit. New v
 
 ### Nosebleed
 - **id:** Nosebleed
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Reach the highest reachable point on the ring -- the summit of the mountain where Foxhound Squad is (per Halopedia), northeast of FOB Delta (per Screen Rant); Gamepressure's "north-west" conflicts with this.
 - **missable:** no
