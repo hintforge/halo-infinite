@@ -15,17 +15,17 @@
  "grid": {"x0": -1.10, "y0": 1.10, "cell": 0.10, "cols": "ABCDEFGH", "rows": 9},
  "numbering": {"mode": "reading_order"},
  "categories": [
-  {"category": "Spartan Core", "letter": "C", "name": "Spartan Core", "color": [110, 200, 255], "shape": "hexagon"},
-  {"category": "Spartan Audio Log", "letter": "U", "name": "UNSC audio log, Spartan series (Evacuation, Retaliation, Reverie, Ringfall, Scattered)", "color": [190, 150, 255]},
-  {"category": "UNSC Audio Log", "letter": "M", "name": "UNSC audio log, other series (Infinity's Approach, Outpost Intel, Recovered Files, The Prisoner)", "color": [150, 130, 230]},
-  {"category": "Banished Audio Log", "letter": "B", "name": "Banished audio log", "color": [255, 120, 90]},
-  {"category": "Propaganda Tower", "letter": "T", "name": "Propaganda tower", "color": [255, 210, 90]},
-  {"category": "HVT Weapon", "letter": "H", "name": "HVT kill reward: weapon you keep for good", "title": "Weapon unlocked by an HVT kill", "color": [225, 45, 75]},
-  {"category": "Unique Weapon", "letter": "W", "name": "Loose weapon lying in the world (does not unlock anything)", "title": "Loose weapon lying in the world", "color": [175, 185, 200], "shape": "square"},
-  {"category": "Mjolnir Armory", "letter": "L", "name": "Mjolnir armory item", "color": [120, 230, 200]},
-  {"category": "Forerunner Archive", "letter": "F", "name": "Forerunner archive", "color": [200, 200, 120]},
-  {"category": "Skull", "letter": "K", "name": "Skull", "color": [240, 240, 240]},
-  {"category": "Armor Upgrade", "letter": "A", "name": "Armor upgrade", "color": [255, 175, 90]}
+  {"category": "Spartan Core", "letter": "C", "icon": "energy-core", "name": "Spartan Core", "color": [110, 200, 255]},
+  {"category": "Spartan Audio Log", "letter": "U", "icon": "audio-log", "name": "UNSC audio log, Spartan series (Evacuation, Retaliation, Reverie, Ringfall, Scattered)", "color": [190, 150, 255]},
+  {"category": "UNSC Audio Log", "letter": "M", "icon": "radio", "name": "UNSC audio log, other series (Infinity's Approach, Outpost Intel, Recovered Files, The Prisoner)", "color": [150, 130, 230]},
+  {"category": "Banished Audio Log", "letter": "B", "icon": "microphone", "name": "Banished audio log", "color": [255, 120, 90]},
+  {"category": "Propaganda Tower", "letter": "T", "icon": "megaphone", "name": "Propaganda tower", "color": [255, 210, 90]},
+  {"category": "HVT Weapon", "letter": "H", "icon": "target", "name": "HVT kill reward: weapon you keep for good", "title": "Weapon unlocked by an HVT kill", "color": [225, 45, 75]},
+  {"category": "Unique Weapon", "letter": "W", "icon": "rifle", "name": "Loose weapon lying in the world (does not unlock anything)", "title": "Loose weapon lying in the world", "color": [175, 185, 200]},
+  {"category": "Mjolnir Armory", "letter": "L", "icon": "helmet", "name": "Mjolnir armory item", "color": [120, 230, 200]},
+  {"category": "Forerunner Archive", "letter": "F", "icon": "rune-stone", "name": "Forerunner archive", "color": [200, 200, 120]},
+  {"category": "Skull", "letter": "K", "icon": "skull", "name": "Skull", "color": [240, 240, 240]},
+  {"category": "Armor Upgrade", "letter": "A", "icon": "armor-upgrade", "name": "Armor upgrade", "color": [255, 175, 90]}
  ],
  "fields": {"zone": "zone", "anchor": "nearest_anchor"},
  "spoilers": [
@@ -57,6 +57,30 @@
   ],
   "notes": {"regex": "-\\s+\\*\\*(?P<code>[A-Z]\\d+)\\b[^*]*:\\*\\*\\s*(?P<note>.*?)\\s*(?P<tags>\\[spoiler:.*\\])?\\s*$", "label": "How to find it (from map-site screenshots)"}
  },
+ "landmarks": {
+  "file": "extract_tools/map_landmarks.json",
+  "kinds": [
+   {"id": 4639, "kind": "fob", "label": "FOBs", "icon": "flag", "letter": "F", "fill": "#f2b73a", "txt": "#241a02", "title": "FOB (fast-travel base)"},
+   {"id": 4640, "kind": "outpost", "label": "Outposts", "icon": "fortress", "letter": "O", "fill": "#e0603a", "txt": "#fff", "title": "Banished facility"},
+   {"id": 4690, "kind": "forerunner", "label": "Forerunner sites", "icon": "orbs", "letter": "S", "fill": "#5aa8ff", "txt": "#04101f", "title": "Forerunner site"}
+  ],
+  "detail": {"regex": "(\\d+) Valor", "template": "{n} Valor"}
+ },
+ "effects": {"Skull": {"label": "Effect", "by_name": {
+   "Boom": {"text": "Double explosion radius"},
+   "Cowbell": {"text": "Faster explosive acceleration"},
+   "IWHBYD": {"text": "Rare dialogue more common"},
+   "Fog": {"text": "Disables the motion tracker"},
+   "Blind": {"text": "Disables the HUD and weapon model"},
+   "Thunderstorm": {"text": "Raises most enemies' rank"},
+   "Famine": {"text": "Enemy-dropped weapons have half ammo"},
+   "Black Eye": {"text": "Shields only recharge when you melee enemies"},
+   "Catch": {"text": "More grenades thrown and dropped"},
+   "Mythic": {"text": "Enemies have more health", "fold": "a late-game Skull"},
+   "Grunt Birthday Party": {"text": "Confetti on Grunt headshots", "fold": "a late-game Skull"},
+   "Bandana": {"text": "Infinite ammo and grenades, no equipment cooldown", "fold": "a late-game Skull"}
+  },
+  "tail": "Finding a Skull does not turn it on: enable it from the Campaign menu, Load Game, Skulls. They are off by default."}},
  "views": [
   {"label": "Whole map", "box": {"grid_pad": 120}},
   {"label": "Island", "box": {"coords": [-0.92, 0.62, -0.48, 0.38]}}
@@ -66,7 +90,7 @@
  "style": {"sidebar_width": 340, "map_bg": "#161f2b", "code_min_width": 38},
  "text": {
   "title": "Halo Infinite collectible map",
-  "subtitle": "Real map, whole-map grid A-H (west to east) by 1-9 (north to south). Each item has a code: letter = type, number = reading order. Green ring and tick = taken. Red round H = weapon you keep for good after killing a High Value Target; grey square W = loose weapon lying in the world (unlocks nothing). Scroll or pinch to zoom, drag to pan. Click a dot to see what it is; mark it taken in the side panel (Mark taken button or the list tick boxes).",
+  "subtitle": "Real map, whole-map grid A-H (west to east) by 1-9 (north to south). Each kind has its own icon, and each item a code: letter = type, number = reading order. Green tick = taken. Red target H = weapon you keep for good after killing a High Value Target; grey gun W = loose weapon lying in the world (unlocks nothing). Scroll or pinch to zoom, drag to pan. Click an icon to see what it is; mark it taken in the side panel (Mark taken button or the list tick boxes).",
   "credit": "Item positions: MapGenie public map data (2026-10-06); base picture: the game's own map art, from MapGenie's tiles. Cell letters are positions on that map, not something the game prints. High Value Targets are left off."
  },
  "test": {"folded_words": [], "hidden_words": [], "min_nopos_rows": 0}

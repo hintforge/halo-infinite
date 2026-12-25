@@ -1,0 +1,236 @@
+{
+ "note": "Named places on the collectible map, in the shape build_map.py reads (MapGenie public map data, 2026-10-06)",
+ "locations": [
+  {
+   "category_id": 4640,
+   "longitude": "-1.01429885870000",
+   "latitude": "0.55208095207075",
+   "title": "The Tower",
+   "description": "350 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.74118387259890",
+   "latitude": "0.76833492685545",
+   "title": "Horn of Abolition",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.94509709495804",
+   "latitude": "0.58840684933044",
+   "title": "Redoubt of Sundering",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.95078520744073",
+   "latitude": "0.43870102443933",
+   "title": "Ransom Keep",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.97134487175893",
+   "latitude": "0.68871394648232",
+   "title": "Forge of Teash",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.93430773772837",
+   "latitude": "0.85199191071611",
+   "title": "Armory of Reckoning",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-1.01148247718730",
+   "latitude": "0.99868604640295",
+   "title": "Outpost Tremonius",
+   "description": "350 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.62227003255703",
+   "latitude": "0.53094491618299",
+   "title": "Gun Battery",
+   "description": ""
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.68447619352304",
+   "latitude": "0.56991565162126",
+   "title": "Gun Battery",
+   "description": ""
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.77501238924140",
+   "latitude": "0.49497171120154",
+   "title": "Gun Battery",
+   "description": ""
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.65302363598613",
+   "latitude": "0.34006725897825",
+   "title": "Annex Ridge",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.89014572989214",
+   "latitude": "0.77145089363805",
+   "title": "Excavation Site",
+   "description": "350 Valor"
+  },
+  {
+   "category_id": 4640,
+   "longitude": "-0.51643918030976",
+   "latitude": "0.38372563494897",
+   "title": "Riven Gate",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.90627846380841",
+   "latitude": "0.47221457486653",
+   "title": "FOB Golf",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.99817819159173",
+   "latitude": "0.48661086798425",
+   "title": "FOB Foxtrot",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.97707623164595",
+   "latitude": "0.60800435734849",
+   "title": "FOB Echo",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.79646843099357",
+   "latitude": "0.60903655157398",
+   "title": "FOB Delta",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.89954624509107",
+   "latitude": "0.70843552057732",
+   "title": "FOB Charlie",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.99781383140913",
+   "latitude": "0.84383507649558",
+   "title": "FOB Alpha",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.80586831464308",
+   "latitude": "0.79634583175798",
+   "title": "FOB Bravo",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.73881238489892",
+   "latitude": "0.36690622355798",
+   "title": "FOB Hotel",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.63654249157392",
+   "latitude": "0.39114848348321",
+   "title": "FOB Juliet",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.61105077709811",
+   "latitude": "0.33355724566587",
+   "title": "FOB Kilo",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.38829364248963",
+   "latitude": "0.32274188389886",
+   "title": "FOB Lima",
+   "description": ""
+  },
+  {
+   "category_id": 4639,
+   "longitude": "-0.35822668279818",
+   "latitude": "0.42722179837834",
+   "title": "FOB November",
+   "description": ""
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.84726734270316",
+   "latitude": "0.57464819667290",
+   "title": "Spire",
+   "description": ""
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.77061536509663",
+   "latitude": "0.28243866080848",
+   "title": "Beacon",
+   "description": ""
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.57073163026905",
+   "latitude": "0.30289404255362",
+   "title": "Beacon",
+   "description": ""
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.90216673248889",
+   "latitude": "0.73582809563582",
+   "title": "Conservatory",
+   "description": "100 Valor"
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.60993639112135",
+   "latitude": "0.48395492815541",
+   "title": "Beacon",
+   "description": ""
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.28546937567353",
+   "latitude": "0.43205771259910",
+   "title": "Beacon",
+   "description": ""
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.30805132912874",
+   "latitude": "0.33063926904464",
+   "title": "The Command Spire",
+   "description": ""
+  },
+  {
+   "category_id": 4690,
+   "longitude": "-0.32191744089943",
+   "latitude": "0.32430057862733",
+   "title": "Nexus",
+   "description": ""
+  }
+ ]
+}

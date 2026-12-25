@@ -1,13 +1,15 @@
 # Halo Infinite -- Mechanics
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-24
+**last_reconciled:** 2026-12-25
 
 Core game-system rules. `_source: deep-research cascade 2026-09-28 · capture: web_fetch_` applies to every claim below unless a line overrides it (P1 base; P2 additions marked "(P2)").
 
 ## Saving and checkpoints
 
 No manual save; autosave only. A "Saving checkpoint" is only a death-reload point; "Saving progress" survives quitting. Checkpoints fire only when you're out of immediate danger with full shields; fast travel, collectibles, HVT kills and outpost clears force a save. Full table: `nav/architecture.md` "Save stations / checkpoints". [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: high · Confirmed: 3 sources, 1 language]
+
+**Quitting and reloading.** Wait for "Saving progress" before you quit; "Saving checkpoint" is not enough. In the open world you come back at a FOB with your progress kept. Inside a mission interior you often come back at the start of the mission or the last major objective, so finish the interior first if you can. Which FOB you come back at is not confirmed: no source says, and the save file holds no position. [spoiler: none · enemy-tier: 0 · puzzle-tier: 0 · confidence: medium · Single source -- verify · class:forum]
 
 ## Shields, health, and melee
 
